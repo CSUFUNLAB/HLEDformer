@@ -11,7 +11,7 @@ pip install -r requirements.txt
 ## Dataset Preparation
 
 ### Long-term Forecasting
-Acquire datasets from [Autoformer](https://drive.google.com/drive/folders/1ZOYpTUa82_jCcxIdTmyr0LXQfvaM9vIy). Organize them in the `./dataset` directory as shown below:
+Acquire datasets from https://drive.google.com/drive/folders/1ZOYpTUa82_jCcxIdTmyr0LXQfvaM9vIy. Organize them in the `./dataset` directory as shown below:
 
 ```
 dataset
